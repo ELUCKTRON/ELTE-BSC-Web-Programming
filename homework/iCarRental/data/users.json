@@ -1,0 +1,34 @@
+{
+    "674bc5999aa34": {
+        "full_name": "saeed :)",
+        "email": "user@example.com",
+        "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+        "is_admin": true,
+        "image": "674bc5999aa34.PNG",
+        "id": "674bc5999aa34"
+    },
+    "674bcfa1e3f23": {
+        "full_name": "ss pa talayi",
+        "email": "user2@example.com",
+        "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+        "is_admin": false,
+        "image": "674bcfa1e3f23.PNG",
+        "id": "674bcfa1e3f23"
+    },
+    "675991c8455c0": {
+        "id": "675991c8455c0",
+        "full_name": "admin adminimum",
+        "email": "admin@example.com",
+        "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+        "is_admin": true,
+        "image": "default.PNG"
+    },
+    "6782d15c987cb": {
+        "id": "6782d15c987cb",
+        "full_name": "xsf gdsgdsg",
+        "email": "user3@example.com",
+        "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+        "is_admin": false,
+        "image": "default.PNG"
+    }
+}

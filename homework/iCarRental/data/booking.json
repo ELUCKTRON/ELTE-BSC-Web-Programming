@@ -1,0 +1,51 @@
+{
+    "674cb707dd396": {
+        "id": "674cb707dd396",
+        "start_date": "2023-11-01",
+        "end_date": "2023-11-07",
+        "user_email": "user@example.com",
+        "car_id": "3"
+    },
+    "674cb707dd397": {
+        "id": "674cb707dd397",
+        "start_date": "2024-01-10",
+        "end_date": "2024-01-15",
+        "user_email": "user@example.com",
+        "car_id": "2"
+    },
+    "674cb707dd398": {
+        "id": "674cb707dd398",
+        "start_date": "2023-12-20",
+        "end_date": "2023-12-25",
+        "user_email": "user@example.com",
+        "car_id": "4"
+    },
+    "674cdc1eb3619": {
+        "id": "674cdc1eb3619",
+        "start_date": "2024-12-11",
+        "end_date": "2024-12-18",
+        "user_email": "user2@example.com",
+        "car_id": "8"
+    },
+    "674e24a6e589c": {
+        "id": "674e24a6e589c",
+        "start_date": "2024-12-19",
+        "end_date": "2024-12-24",
+        "user_email": "user@example.com",
+        "car_id": "5"
+    },
+    "675070cb553c5": {
+        "id": "675070cb553c5",
+        "start_date": "2024-12-04",
+        "end_date": "2024-12-11",
+        "user_email": "user@example.com",
+        "car_id": "674e3c2db5779"
+    },
+    "6773e35fecfa1": {
+        "id": "6773e35fecfa1",
+        "start_date": "2024-12-31",
+        "end_date": "2025-01-22",
+        "user_email": "admin@example.com",
+        "car_id": "8"
+    }
+}
