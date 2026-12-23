@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #444;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+table td {
+    border: 1px brown solid;
+    border-collapse: collapse;
+}
+
+td {
+    width: 3em;
+    height: 3em;
+    background-color: slategrey;
+    background-size: contain;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+td.correct {
+    background-color: green;
+}
+
+.anemo{
+    background-image: url('anemo.webp');
+    background-size: cover;
+
+  }
+  
+.cryo{
+    background-image: url('cryo.webp');
+    background-size: cover;
+
+  }
+  
+.dendro{
+    background-image: url('dendro.webp');
+    background-size: cover;
+
+  }
+  
+.electro{
+    background-image: url('electro.webp');
+    background-size: cover;
+
+  }
+  
+.hydro{
+    background-image: url('hydro.webp');
+    background-size: cover;
+
+  }
+  .pyro{
+    background-image: url('pyro.webp');
+    background-size: cover;
+
+  }
+  .geo{
+    background-image: url('geo.webp');
+    background-size: cover;
+
+  }
