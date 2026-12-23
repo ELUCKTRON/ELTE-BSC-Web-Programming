@@ -1,0 +1,34 @@
+{
+    "67472e329e05f": {
+        "name": "Michael Jackson",
+        "emails": [
+            "michael@example.com"
+        ],
+        "user_id": "67506304cfe94",
+        "id": "67472e329e05f"
+    },
+    "67472e7d0fd8b": {
+        "name": "LeBron James",
+        "emails": [
+            "james@example.com"
+        ],
+        "user_id": "67506304cfe94",
+        "id": "67472e7d0fd8b"
+    },
+    "675997783a564": {
+        "name": "Taylor Swift",
+        "emails": [
+            "taylor@example.com"
+        ],
+        "user_id": "67506304cfe94",
+        "id": "675997783a564"
+    },
+    "675999b8ad882": {
+        "name": "Test User",
+        "emails": [
+            "user@example.com"
+        ],
+        "user_id": "675999013dbff",
+        "id": "675999b8ad882"
+    }
+}
