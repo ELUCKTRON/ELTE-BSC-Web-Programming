@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HUE</title>
+  </head>
+  <body>
+    <h1>
+      Given three range sliders on the web page, which can help you to give the
+      hue, saturation and lightness value of a color. Technical help: in CSS you
+      can give a color in this format: hsl(120, 60%, 70%).
+    </h1>
+    <br />
+    <form>
+      Hue: <input type="range" min="0" max="360" value="0" id="hue" /> <br />
+      Saturation:
+      <input type="range" min="0" max="100" value="50" id="saturation" /> <br />
+      Lightness:
+      <input type="range" min="0" max="100" value="50" id="lightness" /> <br />
+      <button type="button" onclick="changeBackgroundColor()">
+        Set background color
+      </button>
+      <br />
+      HSL string: <input type="text" readonly id="output" />
+    </form>
+
+    <script src="index.js"></script>
+  </body>
+</html>

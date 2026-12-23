@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Groupe task example</title>
+  </head>
+  <body>
+    <h1>hiiii</h1>
+
+    Given three range sliders on the web page, which can help you to give the
+    hue, saturation and lightness value of a color. Technical help: in CSS you
+    can give a color in this format: hsl(120, 60%, 70%).
+    <br />
+    <!-- a. By clicking the button write the generated HSL CSS color code to the
+    input box right after "HSL String" text. (1 point)
+      b. Clicking the button
+    set the background color of the page according to the selected values. (1
+    point)
+     c. Change the background color immediately by moving the sliders.
+    Technical help: use the input event of the sliders! (1 point)
+     -->
+    <form id="inputs">
+      Hue: <input type="range" min="0" max="360" value="0" id="hue" /> <br />
+      Saturation:
+      <input type="range" min="0" max="100" value="50" id="saturation" /> <br />
+      Lightness:
+      <input type="range" min="0" max="100" value="50" id="lightness" /> <br />
+      <button type="button" id="hslButton">Set background color</button> <br />
+      HSL string: <input type="text" readonly id="hslOutput" />
+    </form>
+    <br />
+
+    <div id="contacts">
+      <section>
+        <p class="name">Name: A</p>
+        <p class="email" hidden>Email of A</p>
+        <p class="address" hidden>Address of A</p>
+        <p class="phone" hidden>Phone of A</p>
+        <p>
+          <button data-toggle="email">Email</button>
+          <button data-toggle="address">Address</button>
+          <button data-toggle="phone">Phone</button>
+        </p>
+      </section>
+      <section>
+        <p class="name">Name: B</p>
+        <p class="email" hidden>Email of B</p>
+        <p class="address" hidden>Address of B</p>
+        <p class="phone" hidden>Phone of B</p>
+        <p>
+          <button data-toggle="email">Email</button>
+          <button data-toggle="address">Address</button>
+          <button data-toggle="phone">Phone</button>
+        </p>
+      </section>
+      <section>
+        <p class="name">Name: C</p>
+        <p class="email" hidden>Email of C</p>
+        <p class="address" hidden>Address of C</p>
+        <p class="phone" hidden>Phone of C</p>
+        <p>
+          <button data-toggle="email">Email</button>
+          <button data-toggle="address">Address</button>
+          <button data-toggle="phone">Phone</button>
+        </p>
+      </section>
+    </div>
+    a. Write the label and the the value of the data-toggle attribute of the
+    clicked button to the console! (1 point)
+    <br />
+
+    b. Clicking the button write the contact name to the console. If there was
+    no button click, do nothing! (1 point)
+    <br />
+    c. By clicking any of the button, make the email field of the contact
+    visible. (1 point)
+    <br />
+    d. By clicking a button make that field visible that is specified in the
+    data-toggle attribute of the button. (1 point)
+
+    <script src="index.js"></script>
+  </body>
+</html>
