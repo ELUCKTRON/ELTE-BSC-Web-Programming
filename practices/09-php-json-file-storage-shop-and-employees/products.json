@@ -1,0 +1,76 @@
+{
+    "categories": [
+        {
+            "id": "electronics",
+            "name": "Electronics",
+            "products": [
+                {
+                    "id": "p1",
+                    "name": "Smartphone",
+                    "price": 299.99,
+                    "description": "A high-quality smartphone with a 6-inch display."
+                },
+                {
+                    "id": "p2",
+                    "name": "Laptop",
+                    "price": 899.99,
+                    "description": "Lightweight laptop with 16GB RAM and 512GB SSD."
+                },
+                {
+                    "id": "p3",
+                    "name": "Headphones",
+                    "price": 49.99,
+                    "description": "Noise-canceling over-ear headphones."
+                }
+            ]
+        },
+        {
+            "id": "home_appliances",
+            "name": "Home Appliances",
+            "products": [
+                {
+                    "id": "p4",
+                    "name": "Air Conditioner",
+                    "price": 399.99,
+                    "description": "Energy-efficient air conditioner with remote control."
+                },
+                {
+                    "id": "p5",
+                    "name": "Microwave Oven",
+                    "price": 79.99,
+                    "description": "Compact microwave oven with a digital display."
+                },
+                {
+                    "id": "p6",
+                    "name": "Vacuum Cleaner",
+                    "price": 120,
+                    "description": "Powerful vacuum cleaner with multiple attachments."
+                }
+            ]
+        },
+        {
+            "id": "furniture",
+            "name": "Furniture",
+            "products": [
+                {
+                    "id": "p7",
+                    "name": "Dining Table",
+                    "price": 199.99,
+                    "description": "Wooden dining table that seats up to six people."
+                },
+                {
+                    "id": "p8",
+                    "name": "Office Chair",
+                    "price": 89.99,
+                    "description": "Ergonomic office chair with lumbar support."
+                },
+                {
+                    "id": "p9",
+                    "name": "Bookshelf",
+                    "price": 59.99,
+                    "description": "Five-tier bookshelf with a modern design."
+                }
+            ]
+        }
+    ]
+}

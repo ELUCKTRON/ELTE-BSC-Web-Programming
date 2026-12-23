@@ -1,0 +1,10 @@
+{
+  "student1": {
+    "name": "saeed",
+    "height": 172.0,
+    "courses": {
+      "php": "teacher1",
+      "java": "teacher2"
+    }
+  }
+}
