@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="index.css" />
+    <title>Pixel-Art</title>
+  </head>
+  <body>
+    <h1>Pixel-Art</h1>
+
+    <div class="actions" id="actions">
+      <div class="input-container" id="inputs">
+        <label>Height : </label>
+        <input type="number" id="input-height" data-type="height" />
+        <label>Width : </label>
+        <input type="number" id="input-width" data-type="width" />
+        <label>Pallets : </label>
+        <input type="number" id="pallets-count" />
+      </div>
+      <button type="button" id="display">Create New</button>
+    </div>
+    <span id="validityIndicator" class="indicator"></span>
+    <br />
+    <hr />
+    <div class="previews">
+      <div class="previews-tables" id="previews-tables"></div>
+      <div class="previews-buttons">
+        <button id="edit">edit</button>
+        <button id="delete">delete</button>
+      </div>
+    </div>
+    <label class="saveAlert" id="saveAlert"></label>
+    <hr />
+
+    <h1
+      title="left click to paint , right click to remove "
+      style="display: flex; justify-content: center; align-items: center"
+    >
+      Canvas
+    </h1>
+    <div class="myCanvas" id="myCanvas" style="visibility: hidden">
+      <div class="colors">
+        <label title="left click to choose">Painting Color : </label>
+        <input type="color" class="chosen-color" id="chosen-color" />
+        <label title="left click to save , right click to load from Pallet"
+          >Save Colors :
+        </label>
+        <div class="color-pallet" id="color-pallet"></div>
+        <!-- Information section positioned to the right -->
+        <label>Information : </label>
+        <p class="information">
+          Left click to choose your Painting color.<br />
+          Left click or hold left click to draw on canvas.<br />
+          Right click or hold right click to remove color on canvas.<br />
+          Left click to save to your pallets, right click to take color from
+          pallets.
+        </p>
+      </div>
+      <div class="grid-buttons">
+        <button id="TuggleBorder">TuggleBorder</button>
+        <button id="save">SaveCanvas</button>
+        <button id="saveJPEG">SavePictureAsJPEG</button>
+        <button id="savePNG">SavePictureAsPNG</button>
+        <button id="scaleUp">ZoomIn</button>
+        <button id="scaleDown">ZoomOut</button>
+      </div>
+      <table class="edit" id="new-grid"></table>
+    </div>
+    <canvas id="canvas" style="display: none"></canvas>
+    <script src="index.js"></script>
+  </body>
+</html>
