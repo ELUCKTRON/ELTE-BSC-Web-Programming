@@ -1,0 +1,16 @@
+{
+    "67472e329e05f": {
+        "name": "Michael Jackson",
+        "emails": [
+            "michael@example.com"
+        ],
+        "id": "67472e329e05f"
+    },
+    "67472e7d0fd8b": {
+        "name": "LeBron James",
+        "emails": [
+            "james@example.com"
+        ],
+        "id": "67472e7d0fd8b"
+    }
+}
